@@ -18,7 +18,7 @@ the achievement of sustainable use of wetland resources while ensuring that the 
 
 ## Contact the team
 
-Please contact the `SASSCAL <https://www.sasscal.org/contact-us/>`_ team if in need of any bug reporting, ideas as well as the contribution that will
+Please contact the [SASSCAL] (https://www.sasscal.org/contact-us)team if in need of any bug reporting, ideas as well as the contribution that will
 make the service better. 
 
 
@@ -32,7 +32,7 @@ The team included a list of partnering institutions in partnership with the priv
 ## Licenses
 
 WeMAST service is open and free to be used by a plethora of users. The license is under the GNU General Public User Licenses, version 2.0.0
-The `WeMAST service product is made available under the Creative Commons Attribution 4.0 International Licenses (CC YY 4.0) <https://creativecommons.org/licenses/by/4.0/>`_.
+The [WeMAST service product is made available under the Creative Commons Attribution 4.0 International Licenses (CC YY 4.0)](https://creativecommons.org/licenses/by/4.0)
 The names and boundary do not imply official endorsement or acceptance by the South African Development Community, comprising of the four
 Transboundary Basins, i.e Cuvelai, Zambezi, Limpopo and Okavango.
 
