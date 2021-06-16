@@ -18,7 +18,7 @@ the achievement of sustainable use of wetland resources while ensuring that the 
 
 ## Contact the team
 
-Please contact the [SASSCAL] (https://www.sasscal.org/contact-us)team if in need of any bug reporting, ideas as well as the contribution that will
+Please contact the [SASSCAL](https://www.sasscal.org/contact-us)team if in need of any bug reporting, ideas as well as the contribution that will
 make the service better. 
 
 
