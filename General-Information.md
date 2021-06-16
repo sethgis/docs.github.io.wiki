@@ -3,30 +3,10 @@
 # WETLAND MONITORING AND ASSESSMENT SERVICE
 
 
-.. figure:: https://github.com/sethgis/WeMAST_LTG2-Documentation/blob/26e52b01dd85c598eaa9615c18af5a3925aa8039/Images/COUNTRY.png
-    :width: 600
-    :align: left
-    :height: 300
-    :alt: WeMAST Data Source
-    :figclass: align-centre
+
 ****************************************
 SYSTEM DOCUMENTATION
 ****************************************
-
-.. toctree::
-   :numbered:
-   :maxdepth: 5
-   :caption: Contents:
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`modindex`
-* :ref:`search`
-
-  
-   
 
 # General Information
 
@@ -36,12 +16,9 @@ Wetland and transboundary health over time. The various sub-indicators used are 
 that assesses the anthropogenic pressures and utilization of wetland resources over time. The goal is towards
 the achievement of sustainable use of wetland resources while ensuring that the resources serve all the players in need.
 
-
-
-
 ## Contact the team
 
-Please contact the `SASSCAL <https://www.sasscal.org/contact-us/>`_ team if in need of any bug reporting, ideas as well as contribution that will
+Please contact the `SASSCAL <https://www.sasscal.org/contact-us/>`_ team if in need of any bug reporting, ideas as well as the contribution that will
 make the service better. 
 
 
